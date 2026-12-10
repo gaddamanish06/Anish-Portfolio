@@ -133,13 +133,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function cycleRoles() {
     roleIndex = (roleIndex + 1) % roles.length;
-    roleCycleEl.style.opacity = '0';
+    roleCycleEl.style.transform = 'translateY(-3px)';
     setTimeout(() => {
       roleCycleEl.textContent = roles[roleIndex];
-      roleCycleEl.style.opacity = '1';
+      roleCycleEl.style.transform = 'translateY(0)';
     }, 280);
   }
-  roleCycleEl.style.transition = 'opacity 0.28s ease';
+  roleCycleEl.style.transition = 'transform 0.28s ease';
   if (!prefersReducedMotion) {
     setInterval(cycleRoles, 2600);
   }
