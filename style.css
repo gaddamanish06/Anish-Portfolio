@@ -894,6 +894,7 @@ a.contact-row:hover { color: var(--accent); padding-left: 8px; }
 .contact-row-static { cursor: default; }
 
 .contact-form { display: flex; flex-direction: column; gap: 18px; }
+.contact-form button:disabled { opacity: 0.7; cursor: wait; }
 .form-row { display: flex; flex-direction: column; gap: 8px; }
 .form-row label { font-size: 0.85rem; font-weight: 600; color: var(--heading); }
 .form-row input, .form-row textarea {

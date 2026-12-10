@@ -645,30 +645,32 @@
         </a>
       </div>
 
-      <form class="contact-form reveal" id="contactForm" novalidate>
+      <form class="contact-form reveal" id="contactForm" method="post" action="https://api.web3forms.com/submit">
+        <input type="hidden" name="access_key" value="d7943e85-75a8-41b1-ab2f-27f7e1825e18">
+        <input type="checkbox" name="botcheck" hidden tabindex="-1" autocomplete="off">
         <div class="form-row">
           <label for="fName">Name</label>
-          <input type="text" id="fName" name="name" autocomplete="name">
+          <input type="text" id="fName" name="name" autocomplete="name" required aria-describedby="err-name">
           <span class="field-error" id="err-name"></span>
         </div>
         <div class="form-row">
           <label for="fEmail">Email</label>
-          <input type="email" id="fEmail" name="email" autocomplete="email">
+          <input type="email" id="fEmail" name="email" autocomplete="email" required aria-describedby="err-email">
           <span class="field-error" id="err-email"></span>
         </div>
         <div class="form-row">
           <label for="fSubject">Subject</label>
-          <input type="text" id="fSubject" name="subject">
+          <input type="text" id="fSubject" name="subject" required aria-describedby="err-subject">
           <span class="field-error" id="err-subject"></span>
         </div>
         <div class="form-row">
           <label for="fMessage">Message</label>
-          <textarea id="fMessage" name="message" rows="5"></textarea>
+          <textarea id="fMessage" name="message" rows="5" required aria-describedby="err-message" minlength="10"></textarea>
           <span class="field-error" id="err-message"></span>
         </div>
 
         <button type="submit" class="btn btn-primary btn-block">
-          Send Message <svg width="15" height="15"><use href="#i-arrow"></use></svg>
+          <span data-submit-label>Send Message</span> <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow"></use></svg>
         </button>
 
         <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
