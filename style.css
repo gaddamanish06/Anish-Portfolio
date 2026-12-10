@@ -1047,13 +1047,16 @@ a.contact-row:hover { color: var(--accent); padding-left: 8px; }
     overscroll-behavior: contain;
     background: var(--surface);
     visibility: hidden;
-    transform: translateX(100%);
+    opacity: 0;
+    /* Keep the closed drawer inside the viewport's horizontal scroll area. */
+    transform: translateY(-8px);
     box-shadow: -10px 12px 40px rgba(15,23,42,0.12);
-    transition: transform 0.5s var(--ease), visibility 0s 0.5s;
+    transition: transform 0.24s var(--ease), opacity 0.24s var(--ease), visibility 0s 0.24s;
   }
   .nav-center.open {
     visibility: visible;
-    transform: translateX(0);
+    opacity: 1;
+    transform: translateY(0);
     transition-delay: 0s;
   }
   .nav-links {
