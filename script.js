@@ -172,12 +172,22 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  /* ---------- Contact Form Validation ---------- */
+  /* ---------- Contact Form ---------- */
   const form = document.getElementById('contactForm');
   const formStatus = document.getElementById('formStatus');
 
+  const submitButton = form.querySelector('button[type="submit"]');
+  const submitLabel = submitButton.querySelector('[data-submit-label]');
+  const fields = ['fName', 'fEmail', 'fSubject', 'fMessage'].map(id => document.getElementById(id));
+  const defaultSubmitLabel = submitLabel.textContent;
+  let sending = false;
+  form.noValidate = true;
+
   function setError(fieldId, message) {
-    const row = document.getElementById(fieldId).closest('.form-row');
+    const field = document.getElementById(fieldId);
+    const row = field.closest('.form-row');
+    if (message) field.setAttribute('aria-invalid', 'true');
+    else field.removeAttribute('aria-invalid');
     const errEl = document.getElementById('err-' + fieldId.replace('f', '').toLowerCase());
     if (message) {
       row.classList.add('has-error');
@@ -192,15 +202,13 @@ document.addEventListener('DOMContentLoaded', () => {
     return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
   }
 
-  form.addEventListener('submit', (e) => {
+  form.addEventListener('submit', async (e) => {
     e.preventDefault();
+    if (sending) return;
     formStatus.textContent = '';
     formStatus.className = 'form-status';
 
-    const name = form.name.value.trim();
-    const email = form.email.value.trim();
-    const subject = form.subject.value.trim();
-    const message = form.message.value.trim();
+    const [name, email, subject, message] = fields.map(field => field.value.trim());
 
     let valid = true;
 
@@ -221,27 +229,60 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!valid) {
       formStatus.textContent = 'Please fix the errors above and try again.';
       formStatus.classList.add('error');
+      fields.find(field => field.getAttribute('aria-invalid') === 'true')?.focus();
       return;
     }
 
-    /* No backend wired up yet — this is where an API call would go.
-       Example:
-       fetch('/api/contact', {
-         method: 'POST',
-         headers: { 'Content-Type': 'application/json' },
-         body: JSON.stringify({ name, email, subject, message })
-       });
-    */
+    if (form.elements.namedItem('botcheck').checked) {
+      formStatus.textContent = 'The message was not sent. Please use the email link to contact me directly.';
+      formStatus.classList.add('error');
+      return;
+    }
 
-    formStatus.textContent = 'Thanks — your message has been noted. I\'ll get back to you soon.';
-    formStatus.classList.add('success');
-    form.reset();
+    const accessKey = form.elements.namedItem('access_key').value.trim();
+    if (!accessKey || accessKey === 'YOUR_WEB3FORMS_ACCESS_KEY') {
+      formStatus.textContent = 'The form is not ready yet. Please use the email link to contact me directly.';
+      formStatus.classList.add('error');
+      return;
+    }
+
+    sending = true;
+    submitButton.disabled = true;
+    submitLabel.textContent = 'Sending…';
+    formStatus.textContent = 'Sending your message…';
+    fields.forEach(field => { field.readOnly = true; });
+
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 15000);
+
+    try {
+      const response = await fetch(form.action, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({ access_key: accessKey, name, email, subject, message }),
+        signal: controller.signal
+      });
+      const result = await response.json();
+      if (!response.ok || result?.success !== true) throw new Error('Unconfirmed submission');
+
+      form.reset();
+      formStatus.textContent = 'Thanks! Your message was sent.';
+      formStatus.classList.add('success');
+    } catch {
+      formStatus.textContent = 'Could not confirm your message was sent. Your text is still here. Please use the email link or try again.';
+      formStatus.classList.add('error');
+    } finally {
+      clearTimeout(timeout);
+      fields.forEach(field => { field.readOnly = false; });
+      submitLabel.textContent = defaultSubmitLabel;
+      submitButton.disabled = false;
+      sending = false;
+    }
   });
 
   /* Clear individual field errors as the user types */
-  ['fName', 'fEmail', 'fSubject', 'fMessage'].forEach(id => {
-    const el = document.getElementById(id);
-    el.addEventListener('input', () => setError(id, ''));
+  fields.forEach(field => {
+    field.addEventListener('input', () => setError(field.id, ''));
   });
 
 });
