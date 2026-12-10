@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ML Prediction Demo | Anish Gaddam</title>
+<meta name="description" content="An educational browser demo of Anish Gaddam’s synthetic exam score regression model.">
+<link rel="stylesheet" href="ml-prediction.css">
+<script src="ml-prediction.js" defer></script>
+</head><body><main id="main">
+<a href="../#projects" class="back">← Back to portfolio projects</a>
+<p class="eyebrow">Browser demo · synthetic data</p>
+<h1>Machine Learning Prediction API</h1>
+<p>Try the same linear regression model as the Python project. This browser demo uses exported coefficients, not a hosted FastAPI endpoint. Inputs stay in your browser.</p>
+<form id="prediction">
+<label>Daily study hours<input name="study_hours" type="number" inputmode="decimal" min="0.01" max="24" step="any" value="5" required></label>
+<label>Daily sleep hours<input name="sleep_hours" type="number" inputmode="decimal" min="0.01" max="24" step="any" value="7" required></label>
+<label>Attendance (%)<input name="attendance" type="number" inputmode="decimal" min="0" max="100" step="any" value="90" required></label>
+<button type="submit">Predict sample score</button>
+</form>
+<p><output id="result" aria-live="polite"></output></p>
+<p class="note">This educational model was trained on 16 generated examples. It is not intended to predict a real student’s performance.</p>
+<a href="https://github.com/gaddamanish06/machine-learning-prediction-api" target="_blank" rel="noopener noreferrer">View the Python source (opens in a new tab)</a>
+</main></body></html>

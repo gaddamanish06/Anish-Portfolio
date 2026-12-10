@@ -183,7 +183,7 @@
           </div>
 
           <div class="float-card card-1">
-            <span class="float-num">3+</span>
+            <span class="float-num">4</span>
             <span class="float-label">Projects</span>
           </div>
           <div class="float-card card-2">
@@ -255,7 +255,7 @@
           I build Python applications, REST APIs, and AI-powered solutions, with a focus on backend engineering and solving real-world problems through technology.
         </p>
         <p class="about-text">
-          Through internships and hands-on projects, I’ve gained experience in machine learning, intelligent automation, and database-driven applications. One of my key projects is an AI-powered customer support platform that uses FastAPI, FAISS, and Retrieval-Augmented Generation (RAG) to deliver knowledge-based responses and escalate uncertain queries for human review.
+          Through internships and hands-on projects, I’ve gained experience in machine learning, intelligent automation, and database-driven applications. One of my key projects is a conversational shopping-support prototype that uses a React chat interface, an Express API, and FastAPI to turn product requests into catalog recommendations.
         </p>
         <p class="about-text">
           I’m currently expanding my full-stack development skills and actively seeking entry-level opportunities in Python development, backend engineering, and artificial intelligence.
@@ -429,50 +429,16 @@
     <p class="section-sub center">A collection of projects exploring AI, machine learning, automation, and practical software solutions.</p>
 
     <div class="projects-list">
-
-      <!-- Project 01 — Featured -->
-      <article class="project project-featured reveal">
-        <div class="project-visual">
-          <span class="project-tag">01 / FEATURED PROJECT</span>
-          <svg class="project-art" viewBox="0 0 500 500" aria-hidden="true">
-            <defs>
-              <linearGradient id="gradFeatured" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0%" stop-color="#2563EB"/>
-                <stop offset="100%" stop-color="#60A5FA"/>
-              </linearGradient>
-            </defs>
-            <circle cx="250" cy="250" r="150" fill="none" stroke="url(#gradFeatured)" stroke-width="1.2" opacity="0.5"/>
-            <circle cx="250" cy="250" r="100" fill="none" stroke="url(#gradFeatured)" stroke-width="1.2" opacity="0.4"/>
-            <g stroke="url(#gradFeatured)" stroke-width="1.2" opacity="0.6">
-              <line x1="120" y1="150" x2="250" y2="250"/>
-              <line x1="380" y1="140" x2="250" y2="250"/>
-              <line x1="150" y1="380" x2="250" y2="250"/>
-              <line x1="370" y1="360" x2="250" y2="250"/>
-              <line x1="250" y1="90" x2="250" y2="250"/>
-            </g>
-            <g fill="#2563EB">
-              <circle cx="250" cy="250" r="9"/>
-              <circle cx="120" cy="150" r="5"/>
-              <circle cx="380" cy="140" r="5"/>
-              <circle cx="150" cy="380" r="5"/>
-              <circle cx="370" cy="360" r="5"/>
-              <circle cx="250" cy="90" r="5"/>
-            </g>
-          </svg>
-        </div>
-
+      <article class="project project-showcase reveal">
+        <figure class="project-visual project-media">
+          <span class="project-tag">01 / PROJECT</span>
+          <img loading="lazy" decoding="async" width="1040" height="674" src="assets/projects/support-screenshot.webp" alt="Local screenshot of the React shopping-support chat with sample catalog results.">
+          <figcaption>Local screenshot of the React shopping-support chat with sample catalog results.</figcaption>
+        </figure>
         <div class="project-body">
           <h3>AI-Powered Customer Support Automation Platform</h3>
-          <p class="project-desc">
-            Developed an AI-powered customer support platform using Retrieval-Augmented Generation
-            (RAG) to provide accurate and context-aware responses. Built a backend using FastAPI
-            and Sentence Transformers with FAISS for efficient query processing, with confidence
-            scoring and human escalation mechanisms.
-          </p>
-          <div class="chip-list">
-            <span>Python</span><span>FastAPI</span><span>RAG</span><span>Sentence Transformers</span><span>FAISS</span><span>AI / ML</span>
-          </div>
-
+          <p class="project-desc">A shopping-support prototype that turns product requests into keyword, color, and budget filters and displays matching catalog items in a React chat.</p>
+          <div class="chip-list"><span>React</span><span>Express</span><span>FastAPI</span><span>MongoDB</span></div>
           <div class="project-actions">
             <a href="https://github.com/gaddamanish06/ai-powered-customer-support-platform" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" aria-label="View on GitHub: AI-Powered Customer Support Automation Platform (opens in a new tab)">
               <svg width="15" height="15" aria-hidden="true"><use href="#i-github" fill="currentColor" stroke="none"></use></svg>
@@ -480,45 +446,28 @@
               <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow" transform="rotate(-45 12 12)"></use></svg>
             </a>
             <button class="project-toggle" type="button" aria-controls="details-1" aria-expanded="false">
-              Details <svg width="13" height="13" class="chevron"><use href="#i-plus"></use></svg>
+              Details <svg width="13" height="13" class="chevron" aria-hidden="true"><use href="#i-plus"></use></svg>
             </button>
           </div>
-
           <div class="project-details" id="details-1" hidden inert>
-            <div>
-              <h4>Challenge</h4>
-              <p>Support teams needed fast, accurate answers to repetitive product questions without losing the ability to hand off nuanced cases to a human.</p>
-            </div>
-            <div>
-              <h4>Solution</h4>
-              <p>Built a RAG pipeline that retrieves the most relevant knowledge-base passages via FAISS similarity search, then generates grounded responses with a confidence score that triggers escalation when the model is uncertain.</p>
-            </div>
-            <div>
-              <h4>Key Features</h4>
-              <ul>
-                <li>Context-aware retrieval over a vector index built with Sentence Transformers</li>
-                <li>Confidence scoring with automatic human escalation</li>
-                <li>FastAPI backend designed for low-latency query handling</li>
-              </ul>
-            </div>
+            <div><h4>Challenge</h4><p>Help shoppers find matching items without navigating several filter menus.</p></div>
+            <div><h4>Approach</h4><p>React sends a message to Express, which calls FastAPI. The service parses filters, queries MongoDB or a fallback catalog, and returns product cards with a templated reply.</p></div>
+            <div><h4>Scope</h4><p>The public code shows catalog search and a sample chat flow. RAG, FAISS-based retrieval, and human escalation are listed as planned, not as shipped features.</p></div>
+            <p><a class="case-link" href="assets/projects/support-architecture.svg" target="_blank" rel="noopener noreferrer">Open architecture diagram</a></p>
           </div>
         </div>
       </article>
 
-      <!-- Project 02 — Reversed -->
-      <article class="project project-reverse reveal">
+      <article class="project project-showcase reveal">
+        <figure class="project-visual project-media">
+          <span class="project-tag">02 / PROJECT</span>
+          <img loading="lazy" decoding="async" width="580" height="174" src="assets/projects/plant-architecture.svg" alt="Streamlit accepts a leaf image, preprocesses it, runs Keras inference, and displays a label and lookup result.">
+          <figcaption>Architecture diagram</figcaption>
+        </figure>
         <div class="project-body">
-          <span class="project-tag project-tag-muted">02</span>
           <h3>Plant Disease Detection and Pesticide Recommendation System</h3>
-          <p class="project-desc">
-            Developed a deep-learning application to detect plant diseases from leaf images using
-            CNN models. Built an interface for real-time predictions and pesticide recommendations
-            using the PlantVillage dataset.
-          </p>
-          <div class="chip-list">
-            <span>Python</span><span>CNN</span><span>Deep Learning</span><span>Streamlit</span>
-          </div>
-
+          <p class="project-desc">A Streamlit prototype that runs a saved Keras model on a leaf photo and displays an educational recommendation for mapped disease labels.</p>
+          <div class="chip-list"><span>Python</span><span>Streamlit</span><span>Keras</span><span>Pillow</span></div>
           <div class="project-actions">
             <a href="https://github.com/gaddamanish06/Plant-Disease-Detection-and-Pesticide-Recomendation" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" aria-label="View on GitHub: Plant Disease Detection and Pesticide Recommendation System (opens in a new tab)">
               <svg width="15" height="15" aria-hidden="true"><use href="#i-github" fill="currentColor" stroke="none"></use></svg>
@@ -526,96 +475,75 @@
               <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow" transform="rotate(-45 12 12)"></use></svg>
             </a>
             <button class="project-toggle" type="button" aria-controls="details-2" aria-expanded="false">
-              Details <svg width="13" height="13" class="chevron"><use href="#i-plus"></use></svg>
+              Details <svg width="13" height="13" class="chevron" aria-hidden="true"><use href="#i-plus"></use></svg>
             </button>
           </div>
-
           <div class="project-details" id="details-2" hidden inert>
-            <div>
-              <h4>Challenge</h4>
-              <p>Farmers often lack quick access to expertise for identifying crop diseases early, leading to yield loss.</p>
-            </div>
-            <div>
-              <h4>Solution</h4>
-              <p>Trained a CNN classifier on the PlantVillage dataset and wrapped it in a Streamlit interface that returns a diagnosis and a matching pesticide recommendation from a single leaf photo.</p>
-            </div>
-            <div>
-              <h4>Key Features</h4>
-              <ul>
-                <li>Real-time image classification in the browser</li>
-                <li>Pesticide recommendations mapped to detected disease classes</li>
-                <li>Lightweight enough to run on modest hardware</li>
-              </ul>
-            </div>
+            <div><h4>Challenge</h4><p>Present a leaf-image prediction and describe what the output means.</p></div>
+            <div><h4>Approach</h4><p>The app converts an uploaded leaf photo to normalized 256×256 RGB, runs inference, and looks up recommendations for three mapped labels.</p></div>
+            <div><h4>Scope</h4><p>An educational prototype, not a field-validated diagnosis or pesticide prescription. Unknown results are handled separately.</p></div>
           </div>
-        </div>
-
-        <div class="project-visual project-visual-sm">
-          <svg class="project-art" viewBox="0 0 400 400" aria-hidden="true">
-            <defs>
-              <linearGradient id="gradLeaf" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0%" stop-color="#60A5FA"/>
-                <stop offset="100%" stop-color="#2563EB"/>
-              </linearGradient>
-            </defs>
-            <g fill="none" stroke="url(#gradLeaf)" stroke-width="1.3" opacity="0.55">
-              <rect x="90" y="90" width="60" height="60" rx="10"/>
-              <rect x="180" y="140" width="60" height="60" rx="10"/>
-              <rect x="120" y="220" width="60" height="60" rx="10"/>
-              <rect x="240" y="230" width="60" height="60" rx="10"/>
-              <line x1="150" y1="120" x2="200" y2="150"/>
-              <line x1="180" y1="200" x2="150" y2="230"/>
-              <line x1="210" y1="200" x2="260" y2="240"/>
-            </g>
-          </svg>
         </div>
       </article>
 
-      <!-- Project 03 -->
-      <article class="project project-compact reveal">
+      <article class="project project-showcase reveal">
+        <figure class="project-visual project-media">
+          <span class="project-tag">03 / PROJECT</span>
+          <img loading="lazy" decoding="async" width="964" height="900" src="assets/projects/prediction-screenshot.webp" alt="Local screenshot of the Streamlit score prediction interface with sample inputs.">
+          <figcaption>Local screenshot of the Streamlit score prediction interface with sample inputs.</figcaption>
+        </figure>
         <div class="project-body">
-          <span class="project-tag project-tag-muted">03</span>
           <h3>Machine Learning Prediction API</h3>
-          <p class="project-desc">
-            Built a REST API to serve machine-learning model predictions, with local deployment,
-            testing, and version control handled through Git and Postman.
-          </p>
-          <div class="chip-list">
-            <span>Python</span><span>FastAPI</span><span>Machine Learning</span><span>REST API</span><span>Postman</span>
-          </div>
-
+          <p class="project-desc">A FastAPI service that estimates a sample exam score from study time, sleep, and attendance. Try the same synthetic-data calculation in the browser.</p>
+          <div class="chip-list"><span>Python</span><span>FastAPI</span><span>Pydantic</span><span>scikit-learn</span><span>Streamlit</span></div>
           <div class="project-actions">
             <a href="https://github.com/gaddamanish06/machine-learning-prediction-api" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" aria-label="View on GitHub: Machine Learning Prediction API (opens in a new tab)">
               <svg width="15" height="15" aria-hidden="true"><use href="#i-github" fill="currentColor" stroke="none"></use></svg>
               View on GitHub
               <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow" transform="rotate(-45 12 12)"></use></svg>
             </a>
+            <a href="demos/ml-prediction.html" class="btn btn-primary btn-sm">Try browser demo</a>
             <button class="project-toggle" type="button" aria-controls="details-3" aria-expanded="false">
-              Details <svg width="13" height="13" class="chevron"><use href="#i-plus"></use></svg>
+              Details <svg width="13" height="13" class="chevron" aria-hidden="true"><use href="#i-plus"></use></svg>
             </button>
           </div>
-
           <div class="project-details" id="details-3" hidden inert>
-            <div>
-              <h4>Challenge</h4>
-              <p>Trained models need a reliable, testable interface before they can be used by any downstream application.</p>
-            </div>
-            <div>
-              <h4>Solution</h4>
-              <p>Wrapped a trained model in a FastAPI service with typed request/response schemas, validated locally with a Postman test suite before each release.</p>
-            </div>
-            <div>
-              <h4>Key Features</h4>
-              <ul>
-                <li>Versioned REST endpoints for predictions</li>
-                <li>Postman collection for repeatable testing</li>
-                <li>Structured for straightforward cloud deployment</li>
-              </ul>
-            </div>
+            <div><h4>Challenge</h4><p>Expose a trained model behind a repeatable API with clear input limits.</p></div>
+            <div><h4>Approach</h4><p>A linear regression model trains on 16 generated examples. FastAPI and Pydantic validate the request and return a score bounded to 0–100.</p></div>
+            <div><h4>Scope</h4><p>Uses synthetic data for learning. The browser demo runs the exported calculation locally; it does not call a hosted API or assess real students.</p></div>
+            <p><a class="case-link" href="assets/projects/prediction-architecture.svg" target="_blank" rel="noopener noreferrer">Open architecture diagram</a></p>
           </div>
         </div>
       </article>
 
+      <article class="project project-showcase reveal">
+        <figure class="project-visual project-media">
+          <span class="project-tag">04 / PROJECT</span>
+          <img loading="lazy" decoding="async" width="1040" height="674" src="assets/projects/team-screenshot.webp" alt="Local screenshot of Team Task Manager with demo data.">
+          <figcaption>Local screenshot of Team Task Manager with demo data.</figcaption>
+        </figure>
+        <div class="project-body">
+          <h3>Team Task Manager</h3>
+          <p class="project-desc">A local Node.js and JavaScript prototype for organizing projects, assigning tasks, and tracking team progress in a dashboard.</p>
+          <div class="chip-list"><span>Node.js</span><span>JavaScript</span><span>REST APIs</span><span>JSON</span></div>
+          <div class="project-actions">
+            <a href="https://github.com/gaddamanish06/team-task-manager" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" aria-label="View on GitHub: Team Task Manager (opens in a new tab)">
+              <svg width="15" height="15" aria-hidden="true"><use href="#i-github" fill="currentColor" stroke="none"></use></svg>
+              View on GitHub
+              <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow" transform="rotate(-45 12 12)"></use></svg>
+            </a>
+            <button class="project-toggle" type="button" aria-controls="details-4" aria-expanded="false">
+              Details <svg width="13" height="13" class="chevron" aria-hidden="true"><use href="#i-plus"></use></svg>
+            </button>
+          </div>
+          <div class="project-details" id="details-4" hidden inert>
+            <div><h4>Challenge</h4><p>Separate team roles and project permissions while keeping task assignment straightforward.</p></div>
+            <div><h4>Approach</h4><p>HTTP endpoints handle login, project membership, tasks, and dashboard totals. Admin, owner, and membership checks limit access, and a local JSON file stores demo data.</p></div>
+            <div><h4>Scope</h4><p>A local workflow prototype, not a hosted multi-tenant service. It shows task states, assignments, and overdue counts.</p></div>
+            <p><a class="case-link" href="assets/projects/team-architecture.svg" target="_blank" rel="noopener noreferrer">Open architecture diagram</a></p>
+          </div>
+        </div>
+      </article>
     </div>
   </section>
 

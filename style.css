@@ -1129,3 +1129,15 @@ a.contact-row:hover { color: var(--accent); padding-left: 8px; }
 /* Do not delay the first screen; later sections retain scroll reveal. */
 .hero .reveal { opacity: 1; transform: none; }
 .project-actions .btn, .project-actions .project-toggle { min-height: 44px; }
+
+/* Project evidence: consistent media placement and compact cards */
+.project-showcase { grid-template-columns: minmax(0, 1fr) minmax(0, 1.18fr); }
+.project-media { min-height: 0; flex-direction: column; gap: 9px; padding: 54px clamp(12px, 2.5vw, 30px) 18px; }
+.project-media img { display: block; width: 100%; height: auto; max-height: 410px; object-fit: contain; border-radius: 8px; }
+.project-media figcaption { color: #CDDDF3; font-size: .79rem; line-height: 1.4; text-align: center; }
+.case-link { color: var(--accent); text-decoration: underline; }
+@media (max-width: 768px) {
+  .project-showcase { grid-template-columns: minmax(0, 1fr); }
+  .project-media { padding-top: 45px; }
+  .project-media img { max-height: 320px; }
+}
