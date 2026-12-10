@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=portfolio-v2-02">
+<link rel="stylesheet" href="style.css?v=portfolio-v2-qa1">
 </head>
 <body>
 
@@ -48,7 +48,7 @@
   <div class="nav-inner">
     <a href="#home" class="nav-logo">AG</a>
 
-    <div class="nav-center">
+    <div class="nav-center" id="navMenu">
       <ul class="nav-links" id="navLinks">
         <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
         <li><a href="#about" class="nav-link" data-section="about">About</a></li>
@@ -69,7 +69,7 @@
         <svg width="19" height="19"><use href="#i-github"></use></svg>
       </a>
       <a href="#contact" class="btn btn-primary btn-sm">Let's Talk</a>
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation" aria-controls="navMenu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
     </div>
@@ -424,12 +424,12 @@
               View on GitHub
               <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow" transform="rotate(-45 12 12)"></use></svg>
             </a>
-            <button class="project-toggle" data-target="details-1" aria-expanded="false">
+            <button class="project-toggle" type="button" aria-controls="details-1" aria-expanded="false">
               Details <svg width="13" height="13" class="chevron"><use href="#i-plus"></use></svg>
             </button>
           </div>
 
-          <div class="project-details" id="details-1" hidden>
+          <div class="project-details" id="details-1" hidden inert>
             <div>
               <h4>Challenge</h4>
               <p>Support teams needed fast, accurate answers to repetitive product questions without losing the ability to hand off nuanced cases to a human.</p>
@@ -470,12 +470,12 @@
               View on GitHub
               <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow" transform="rotate(-45 12 12)"></use></svg>
             </a>
-            <button class="project-toggle" data-target="details-2" aria-expanded="false">
+            <button class="project-toggle" type="button" aria-controls="details-2" aria-expanded="false">
               Details <svg width="13" height="13" class="chevron"><use href="#i-plus"></use></svg>
             </button>
           </div>
 
-          <div class="project-details" id="details-2" hidden>
+          <div class="project-details" id="details-2" hidden inert>
             <div>
               <h4>Challenge</h4>
               <p>Farmers often lack quick access to expertise for identifying crop diseases early, leading to yield loss.</p>
@@ -535,12 +535,12 @@
               View on GitHub
               <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow" transform="rotate(-45 12 12)"></use></svg>
             </a>
-            <button class="project-toggle" data-target="details-3" aria-expanded="false">
+            <button class="project-toggle" type="button" aria-controls="details-3" aria-expanded="false">
               Details <svg width="13" height="13" class="chevron"><use href="#i-plus"></use></svg>
             </button>
           </div>
 
-          <div class="project-details" id="details-3" hidden>
+          <div class="project-details" id="details-3" hidden inert>
             <div>
               <h4>Challenge</h4>
               <p>Trained models need a reliable, testable interface before they can be used by any downstream application.</p>
@@ -699,6 +699,6 @@
   </button>
 </footer>
 
-<script src="script.js?v=portfolio-v2-02"></script>
+<script src="script.js?v=portfolio-v2-qa1"></script>
 </body>
 </html>
