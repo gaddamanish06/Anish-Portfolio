@@ -1058,3 +1058,44 @@ a.contact-row:hover { color: var(--accent); padding-left: 8px; }
   .project-body { padding: 28px; }
   .footer-inner { flex-direction: column; }
 }
+
+/* Portfolio V2: recruiter access, responsive portrait, and focus */
+.hero-proof { color: var(--text-muted); margin: -12px 0 22px; max-width: 48ch; }
+.photo-frame { margin-inline: auto; border-color: color-mix(in srgb, var(--accent) 35%, var(--border)); }
+.photo-frame picture { display: block; }
+.recruiter-section { padding-block: clamp(38px, 5vw, 65px); }
+.recruiter-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(210px, max-content);
+  align-items: center;
+  gap: clamp(18px, 4vw, 44px);
+  padding: clamp(20px, 4.5vw, 42px);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+}
+.recruiter-panel h2 { color: var(--heading); font-size: clamp(1.45rem, 3vw, 2rem); line-height: 1.2; margin-bottom: 10px; }
+.recruiter-panel p:not(.eyebrow), .portfolio-faq details p { color: var(--text-muted); }
+.recruiter-stack { margin-top: 15px; }
+.recruiter-actions { display: grid; justify-items: stretch; gap: 10px; }
+.recruiter-actions .btn { justify-content: center; text-align: center; min-height: 44px; }
+.recruiter-contact, .portfolio-faq details a { color: var(--accent); text-decoration: underline; text-underline-offset: 0.2em; }
+.recruiter-contact { justify-self: center; padding: 8px; }
+.portfolio-faq details { border-bottom: 1px solid var(--border); }
+.portfolio-faq details p { padding: 0 0 16px; }
+.portfolio-faq summary { min-height: 44px; padding-block: 12px; color: var(--heading); cursor: pointer; font-weight: 700; }
+:where(a, button, summary, input, textarea, select):focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+@media (max-width: 640px) {
+  .recruiter-panel { grid-template-columns: minmax(0, 1fr); }
+  .hero-proof { margin-top: -4px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; }
+  .role-cycle::after { animation: none; }
+}
+
+/* Matching icons and credential links */
+.skill-card h3 { display: flex; gap: 9px; align-items: center; }
+.skill-icon { flex: 0 0 auto; color: var(--accent); }
+.cert-verify { display: inline-block; min-height: 32px; padding-block: 5px; color: var(--accent); text-decoration: underline; text-underline-offset: .2em; }

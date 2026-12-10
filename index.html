@@ -98,10 +98,12 @@
         <p class="hero-intro">
           I build backend applications, REST APIs, and intelligent software solutions by combining Python, modern web technologies, and artificial intelligence.
         </p>
+        <p class="hero-proof">Explore my work in API development, machine learning, and automation.
+        </p>
 
         <div class="hero-cta">
           <a href="#projects" class="btn btn-primary">View My Work</a>
-          <a href="#contact" class="btn btn-outline">Let's Talk <svg width="15" height="15"><use href="#i-arrow"></use></svg></a>
+          <a href="#recruiter" class="btn btn-outline">Recruiter overview <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
         </div>
 
         <div class="hero-social">
@@ -141,7 +143,10 @@
           </svg>
 
           <div class="photo-frame">
-            <img src="assets/profile.jpg" alt="Portrait of Anish Gaddam" class="hero-photo" width="480" height="560">
+            <picture>
+              <source srcset="assets/profile.webp" type="image/webp">
+              <img src="assets/profile.jpg" alt="Portrait of Anish Gaddam" class="hero-photo" width="480" height="560" fetchpriority="high" decoding="async">
+            </picture>
           </div>
 
           <div class="float-card card-1">
@@ -154,7 +159,7 @@
           </div>
           <div class="float-card card-3">
             <span class="float-dot"></span>
-            <span class="float-label">Open to full-time opportunities.</span>
+            <span class="float-label">Open to full-time work</span>
           </div>
         </div>
       </div>
@@ -163,6 +168,24 @@
 
     <a href="#value" class="scroll-hint" aria-label="Scroll down"><span></span></a>
   </header>
+
+  <section class="section recruiter-section" id="recruiter" aria-labelledby="recruiter-title">
+    <div class="recruiter-panel">
+      <div>
+        <p class="eyebrow">FOR RECRUITERS</p>
+        <h2 id="recruiter-title">Anish at a glance</h2>
+        <p>AI/ML graduate based in Hyderabad. Open to full-time, entry-level Python, backend, and applied AI roles.</p>
+        <ul class="chip-list recruiter-stack" aria-label="Core technologies">
+          <li>Python</li><li>FastAPI</li><li>SQL</li><li>Machine Learning</li>
+        </ul>
+      </div>
+      <div class="recruiter-actions">
+        <a href="assets/Anish-Gaddam-Resume.pdf" class="btn btn-primary" target="_blank" rel="noopener noreferrer" aria-label="View resume PDF (opens in a new tab)">View résumé</a>
+        <a href="assets/Anish-Gaddam-Resume.pdf" class="btn btn-outline" download="Anish-Gaddam-Resume.pdf">Download résumé (PDF)</a>
+        <a href="#contact" class="recruiter-contact">Contact Anish <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </section>
 
   <!-- ============ VALUE STRIP ============ -->
   <section class="value-strip" id="value">
@@ -253,25 +276,32 @@
 
     <div class="skills-grid">
       <div class="skill-card reveal">
-        <h3>Programming</h3>
+        <h3><svg class="skill-icon" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 8l-4 4 4 4m16-8 4 4-4 4M15 5l-6 14"/></svg>Languages</h3>
         <ul>
           <li>Python</li>
           <li>Java</li>
           <li>SQL</li>
+          <li>JavaScript</li>
         </ul>
       </div>
       <div class="skill-card reveal">
-        <h3>AI &amp; Machine Learning</h3>
+        <h3><svg class="skill-icon" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 5h16v5H4zm0 9h16v5H4zm3-7h1m-1 9h1"/></svg>Backend &amp; APIs</h3>
         <ul>
-          <li>Artificial Intelligence</li>
-          <li>Machine Learning</li>
-          <li>Deep Learning</li>
-          <li>LLM-based Applications</li>
-          <li>AI Automation</li>
+          <li>FastAPI</li>
+          <li>REST API development</li>
+          <li>API integration</li>
         </ul>
       </div>
       <div class="skill-card reveal">
-        <h3>Frameworks &amp; Libraries</h3>
+        <h3><svg class="skill-icon" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 5h18v14H3zm0 4h18"/></svg>Frontend</h3>
+        <ul>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>React</li>
+        </ul>
+      </div>
+      <div class="skill-card reveal">
+        <h3><svg class="skill-icon" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 19v-6m5 6V9m5 10v-4m5 4V5"/></svg>Applied AI &amp; ML</h3>
         <ul>
           <li>TensorFlow</li>
           <li>PyTorch</li>
@@ -281,26 +311,20 @@
         </ul>
       </div>
       <div class="skill-card reveal">
-        <h3>Backend &amp; APIs</h3>
-        <ul>
-          <li>FastAPI</li>
-          <li>REST APIs</li>
-          <li>API Integration</li>
-        </ul>
-      </div>
-      <div class="skill-card reveal">
-        <h3>Databases</h3>
+        <h3><svg class="skill-icon" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 7c0-2 16-2 16 0v10c0 2-16 2-16 0zM4 12c0 2 16 2 16 0"/></svg>Data &amp; Search</h3>
         <ul>
           <li>MySQL</li>
           <li>Microsoft SQL Server</li>
+          <li>FAISS</li>
         </ul>
       </div>
       <div class="skill-card reveal">
-        <h3>Tools</h3>
+        <h3><svg class="skill-icon" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 6h16v12H4zm3 4 2 2-2 2m5 0h4"/></svg>Tools &amp; Fundamentals</h3>
         <ul>
           <li>Git</li>
+          <li>GitHub</li>
           <li>Postman</li>
-          <li>FAISS</li>
+          <li>Data structures and algorithms</li>
         </ul>
       </div>
     </div>
@@ -319,14 +343,12 @@
           <span class="timeline-line"></span>
         </div>
         <div class="timeline-content">
-          <p class="timeline-date">November 2025 – Present</p>
+          <p class="timeline-date">Started November 2025</p>
           <h3 class="timeline-role">AI/ML Engineer Intern</h3>
           <p class="timeline-org">Turquoic Consulting FZC</p>
           <ul class="timeline-list">
-            <li>Developed automation workflows for social media platforms.</li>
-            <li>Worked on AI-based automation systems for generating replies and managing user interactions.</li>
-            <li>Integrated APIs and tools for message handling, content responses, and workflow execution.</li>
-            <li>Applied AI concepts to real-world automation and business use cases.</li>
+            <li>Built Instagram automation workflows for message handling and AI-generated replies.</li>
+          <li>Integrated APIs and automation tools for message processing and workflow execution.</li>
           </ul>
           <div class="chip-list">
             <span>Artificial Intelligence</span>
@@ -571,10 +593,26 @@
 
     <div class="cert-list">
       <div class="cert-row reveal">
+        <svg width="20" height="20" class="cert-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 5h16v12H4zM8 9h8m-8 4h6"/></svg>
+        <div>
+          <h3>Introduction to Modern AI</h3>
+          <p>Cisco Networking Academy · September 2026</p>
+          <a class="cert-verify" href="https://www.netacad.com/recognitions/verify/3a29b9d1-e8bd-458f-a813-85ae009a3012" target="_blank" rel="noopener noreferrer">Verify with Cisco</a>
+        </div>
+      </div>
+      <div class="cert-row reveal">
+        <svg width="20" height="20" class="cert-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 5h14v14H5zM8 9h8m-8 4h6"/></svg>
+        <div>
+          <h3>Unlocking LLMs and Creative Prompt Engineering</h3>
+          <p>EnsoView and Sreenidhi Institute of Science and Technology · September 2023</p>
+        </div>
+      </div>
+      <div class="cert-row reveal">
         <svg width="20" height="20" class="cert-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4h16v12H4z"/><path d="M8 20h8M12 16v4"/></svg>
         <div>
           <h3>SQL and Relational Databases 101</h3>
           <p>IBM Developer Skills Network</p>
+          <a class="cert-verify" href="https://courses.cognitiveclass.ai/certificates/ac45187b56e84159bfef86edef74529b" target="_blank" rel="noopener noreferrer">Verify SQL and Relational Databases 101</a>
         </div>
       </div>
       <div class="cert-row reveal">
@@ -582,6 +620,7 @@
         <div>
           <h3>Prompt Engineering for Everyone</h3>
           <p>IBM Developer Skills Network</p>
+          <a class="cert-verify" href="https://courses.cognitiveclass.ai/certificates/580b78e888994a239e8175aca4dbd182" target="_blank" rel="noopener noreferrer">Verify Prompt Engineering for Everyone</a>
         </div>
       </div>
       <div class="cert-row reveal">
@@ -617,6 +656,28 @@
   </section>
 
   <!-- ============ CONTACT ============ -->
+  <section class="section portfolio-faq" id="faq" aria-labelledby="faq-title">
+    <p class="eyebrow">QUICK ANSWERS</p>
+    <h2 class="section-heading" id="faq-title">Ask Anish</h2>
+    <p class="section-sub">Short answers about my work and availability. No chat data is collected.</p>
+    <details>
+      <summary>What roles are you looking for?</summary>
+      <p>Full-time, entry-level roles in Python development, backend engineering, or applied AI. <a href="#contact">Get in touch</a>.</p>
+    </details>
+    <details>
+      <summary>Where can I see your code?</summary>
+      <p>Each card in <a href="#projects">Selected Work</a> links to its public GitHub repository.</p>
+    </details>
+    <details>
+      <summary>What’s your degree and final CGPA?</summary>
+      <p>I completed a B.Tech in Artificial Intelligence and Machine Learning (2022–2026) with a final CGPA of 7.60/10. See <a href="#about">Education</a>.</p>
+    </details>
+    <details>
+      <summary>Where can I find your résumé?</summary>
+      <p>The <a href="#recruiter">recruiter overview</a> includes both a browser preview and a PDF download.</p>
+    </details>
+  </section>
+
   <section class="section" id="contact">
     <p class="eyebrow">06 / Contact</p>
     <h2 class="section-heading">Let's build something<br>intelligent.</h2>
