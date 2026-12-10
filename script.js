@@ -95,7 +95,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   /* ---------- Role Cycler (Hero) ---------- */
   const roleCycleEl = document.getElementById('roleCycle');
-  const roles = ['AI Engineer', 'Machine Learning Developer', 'Python Developer', 'Problem Solver'];
+  const roles = ['Python Developer', 'AI/ML Developer', 'Backend Developer', 'Full-Stack Developer'];
   let roleIndex = 0;
 
   function cycleRoles() {
