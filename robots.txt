@@ -1,0 +1,4 @@
+# This project-path file is not the host-wide robots policy.
+User-agent: *
+Allow: /
+Sitemap: https://gaddamanish06.github.io/Anish-Portfolio/sitemap.xml

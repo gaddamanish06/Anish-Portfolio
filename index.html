@@ -11,15 +11,48 @@
 (function(){try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}})();
 </script>
 
+<link rel="canonical" href="https://gaddamanish06.github.io/Anish-Portfolio/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="en_IN">
+<meta property="og:site_name" content="Anish Gaddam Portfolio">
 <meta property="og:title" content="Anish Gaddam | Python Developer | AI/ML Graduate">
-<meta property="og:description" content="Anish Gaddam is a Python developer and AI/ML graduate building backend applications, REST APIs, and intelligent software solutions.">
-<meta property="og:image" content="assets/profile.jpg">
+<meta property="og:description" content="Python, backend development, and applied AI projects by Anish Gaddam. Open to full-time opportunities.">
+<meta property="og:url" content="https://gaddamanish06.github.io/Anish-Portfolio/">
+<meta property="og:image" content="https://gaddamanish06.github.io/Anish-Portfolio/assets/social-preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Anish Gaddam, Python developer and AI/ML graduate.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Anish Gaddam | Python Developer | AI/ML Graduate">
+<meta name="twitter:description" content="Python, backend development, and applied AI projects by Anish Gaddam. Open to full-time opportunities.">
+<meta name="twitter:image" content="https://gaddamanish06.github.io/Anish-Portfolio/assets/social-preview.jpg">
+<meta name="twitter:image:alt" content="Anish Gaddam, Python developer and AI/ML graduate.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": "https://gaddamanish06.github.io/Anish-Portfolio/",
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "https://gaddamanish06.github.io/Anish-Portfolio/#anish",
+    "name": "Anish Gaddam",
+    "url": "https://gaddamanish06.github.io/Anish-Portfolio/",
+    "description": "Python developer and AI/ML graduate working on backend applications, REST APIs, and applied AI.",
+    "image": "https://gaddamanish06.github.io/Anish-Portfolio/assets/profile.jpg",
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Sreenidhi Institute of Science and Technology"
+    },
+    "knowsAbout": ["Python", "Backend development", "REST APIs", "Machine learning", "Artificial intelligence"],
+    "sameAs": ["https://github.com/gaddamanish06", "https://www.linkedin.com/in/gaddamanish"]
+  }
+}
+</script>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=portfolio-v2-02">
+<link rel="stylesheet" href="style.css?v=portfolio-v2-final2">
 </head>
 <body>
 
@@ -36,6 +69,7 @@
   <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" stroke-width="1.8"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke-width="1.8" stroke-linecap="round"/></symbol>
   <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 9v4m0 4h.01M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 </svg>
@@ -48,7 +82,7 @@
   <div class="nav-inner">
     <a href="#home" class="nav-logo">AG</a>
 
-    <div class="nav-center">
+    <div class="nav-center" id="navMenu">
       <ul class="nav-links" id="navLinks">
         <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
         <li><a href="#about" class="nav-link" data-section="about">About</a></li>
@@ -69,7 +103,7 @@
         <svg width="19" height="19"><use href="#i-github"></use></svg>
       </a>
       <a href="#contact" class="btn btn-primary btn-sm">Let's Talk</a>
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation" aria-controls="navMenu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
     </div>
@@ -98,10 +132,12 @@
         <p class="hero-intro">
           I build backend applications, REST APIs, and intelligent software solutions by combining Python, modern web technologies, and artificial intelligence.
         </p>
+        <p class="hero-proof">Explore my work in API development, machine learning, and automation.
+        </p>
 
         <div class="hero-cta">
           <a href="#projects" class="btn btn-primary">View My Work</a>
-          <a href="#contact" class="btn btn-outline">Let's Talk <svg width="15" height="15"><use href="#i-arrow"></use></svg></a>
+          <a href="#recruiter" class="btn btn-outline">Recruiter overview <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
         </div>
 
         <div class="hero-social">
@@ -141,11 +177,14 @@
           </svg>
 
           <div class="photo-frame">
-            <img src="assets/profile.jpg" alt="Portrait of Anish Gaddam" class="hero-photo" width="480" height="560">
+            <picture>
+              <source srcset="assets/profile.webp" type="image/webp">
+              <img src="assets/profile.jpg" alt="Portrait of Anish Gaddam" class="hero-photo" width="480" height="560" fetchpriority="high" decoding="async">
+            </picture>
           </div>
 
           <div class="float-card card-1">
-            <span class="float-num">3+</span>
+            <span class="float-num">4</span>
             <span class="float-label">Projects</span>
           </div>
           <div class="float-card card-2">
@@ -154,7 +193,7 @@
           </div>
           <div class="float-card card-3">
             <span class="float-dot"></span>
-            <span class="float-label">Open to full-time opportunities.</span>
+            <span class="float-label">Open to full-time work</span>
           </div>
         </div>
       </div>
@@ -163,6 +202,24 @@
 
     <a href="#value" class="scroll-hint" aria-label="Scroll down"><span></span></a>
   </header>
+
+  <section class="section recruiter-section" id="recruiter" aria-labelledby="recruiter-title">
+    <div class="recruiter-panel">
+      <div>
+        <p class="eyebrow">FOR RECRUITERS</p>
+        <h2 id="recruiter-title">Anish at a glance</h2>
+        <p>AI/ML graduate based in Hyderabad. Open to full-time, entry-level Python, backend, and applied AI roles.</p>
+        <ul class="chip-list recruiter-stack" aria-label="Core technologies">
+          <li>Python</li><li>FastAPI</li><li>SQL</li><li>Machine Learning</li>
+        </ul>
+      </div>
+      <div class="recruiter-actions">
+        <a href="assets/Anish-Gaddam-Resume.pdf" class="btn btn-primary" target="_blank" rel="noopener noreferrer" aria-label="View résumé (PDF, opens in a new tab)">View résumé</a>
+        <a href="assets/Anish-Gaddam-Resume.pdf" class="btn btn-outline" download="Anish-Gaddam-Resume.pdf">Download résumé (PDF)</a>
+        <a href="#contact" class="recruiter-contact">Contact Anish <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </section>
 
   <!-- ============ VALUE STRIP ============ -->
   <section class="value-strip" id="value">
@@ -199,7 +256,7 @@
           I build Python applications, REST APIs, and AI-powered solutions, with a focus on backend engineering and solving real-world problems through technology.
         </p>
         <p class="about-text">
-          Through internships and hands-on projects, I’ve gained experience in machine learning, intelligent automation, and database-driven applications. One of my key projects is an AI-powered customer support platform that uses FastAPI, FAISS, and Retrieval-Augmented Generation (RAG) to deliver knowledge-based responses and escalate uncertain queries for human review.
+          Through internships and hands-on projects, I’ve gained experience in machine learning, intelligent automation, and database-driven applications. One of my key projects is a conversational shopping-support prototype that uses a React chat interface, an Express API, and FastAPI to turn product requests into catalog recommendations.
         </p>
         <p class="about-text">
           I’m currently expanding my full-stack development skills and actively seeking entry-level opportunities in Python development, backend engineering, and artificial intelligence.
@@ -253,25 +310,32 @@
 
     <div class="skills-grid">
       <div class="skill-card reveal">
-        <h3>Programming</h3>
+        <h3><svg class="skill-icon" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 8l-4 4 4 4m16-8 4 4-4 4M15 5l-6 14"/></svg>Languages</h3>
         <ul>
           <li>Python</li>
           <li>Java</li>
           <li>SQL</li>
+          <li>JavaScript</li>
         </ul>
       </div>
       <div class="skill-card reveal">
-        <h3>AI &amp; Machine Learning</h3>
+        <h3><svg class="skill-icon" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 5h16v5H4zm0 9h16v5H4zm3-7h1m-1 9h1"/></svg>Backend &amp; APIs</h3>
         <ul>
-          <li>Artificial Intelligence</li>
-          <li>Machine Learning</li>
-          <li>Deep Learning</li>
-          <li>LLM-based Applications</li>
-          <li>AI Automation</li>
+          <li>FastAPI</li>
+          <li>REST API development</li>
+          <li>API integration</li>
         </ul>
       </div>
       <div class="skill-card reveal">
-        <h3>Frameworks &amp; Libraries</h3>
+        <h3><svg class="skill-icon" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 5h18v14H3zm0 4h18"/></svg>Frontend</h3>
+        <ul>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>React</li>
+        </ul>
+      </div>
+      <div class="skill-card reveal">
+        <h3><svg class="skill-icon" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 19v-6m5 6V9m5 10v-4m5 4V5"/></svg>Applied AI &amp; ML</h3>
         <ul>
           <li>TensorFlow</li>
           <li>PyTorch</li>
@@ -281,26 +345,20 @@
         </ul>
       </div>
       <div class="skill-card reveal">
-        <h3>Backend &amp; APIs</h3>
-        <ul>
-          <li>FastAPI</li>
-          <li>REST APIs</li>
-          <li>API Integration</li>
-        </ul>
-      </div>
-      <div class="skill-card reveal">
-        <h3>Databases</h3>
+        <h3><svg class="skill-icon" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 7c0-2 16-2 16 0v10c0 2-16 2-16 0zM4 12c0 2 16 2 16 0"/></svg>Data &amp; Search</h3>
         <ul>
           <li>MySQL</li>
           <li>Microsoft SQL Server</li>
+          <li>FAISS</li>
         </ul>
       </div>
       <div class="skill-card reveal">
-        <h3>Tools</h3>
+        <h3><svg class="skill-icon" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 6h16v12H4zm3 4 2 2-2 2m5 0h4"/></svg>Tools &amp; Fundamentals</h3>
         <ul>
           <li>Git</li>
+          <li>GitHub</li>
           <li>Postman</li>
-          <li>FAISS</li>
+          <li>Data structures and algorithms</li>
         </ul>
       </div>
     </div>
@@ -319,14 +377,12 @@
           <span class="timeline-line"></span>
         </div>
         <div class="timeline-content">
-          <p class="timeline-date">November 2025 – Present</p>
+          <p class="timeline-date">Started November 2025</p>
           <h3 class="timeline-role">AI/ML Engineer Intern</h3>
           <p class="timeline-org">Turquoic Consulting FZC</p>
           <ul class="timeline-list">
-            <li>Developed automation workflows for social media platforms.</li>
-            <li>Worked on AI-based automation systems for generating replies and managing user interactions.</li>
-            <li>Integrated APIs and tools for message handling, content responses, and workflow execution.</li>
-            <li>Applied AI concepts to real-world automation and business use cases.</li>
+            <li>Built Instagram automation workflows for message handling and AI-generated replies.</li>
+          <li>Integrated APIs and automation tools for message processing and workflow execution.</li>
           </ul>
           <div class="chip-list">
             <span>Artificial Intelligence</span>
@@ -374,193 +430,122 @@
     <p class="section-sub center">A collection of projects exploring AI, machine learning, automation, and practical software solutions.</p>
 
     <div class="projects-list">
-
-      <!-- Project 01 — Featured -->
-      <article class="project project-featured reveal">
-        <div class="project-visual">
-          <span class="project-tag">01 / FEATURED PROJECT</span>
-          <svg class="project-art" viewBox="0 0 500 500" aria-hidden="true">
-            <defs>
-              <linearGradient id="gradFeatured" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0%" stop-color="#2563EB"/>
-                <stop offset="100%" stop-color="#60A5FA"/>
-              </linearGradient>
-            </defs>
-            <circle cx="250" cy="250" r="150" fill="none" stroke="url(#gradFeatured)" stroke-width="1.2" opacity="0.5"/>
-            <circle cx="250" cy="250" r="100" fill="none" stroke="url(#gradFeatured)" stroke-width="1.2" opacity="0.4"/>
-            <g stroke="url(#gradFeatured)" stroke-width="1.2" opacity="0.6">
-              <line x1="120" y1="150" x2="250" y2="250"/>
-              <line x1="380" y1="140" x2="250" y2="250"/>
-              <line x1="150" y1="380" x2="250" y2="250"/>
-              <line x1="370" y1="360" x2="250" y2="250"/>
-              <line x1="250" y1="90" x2="250" y2="250"/>
-            </g>
-            <g fill="#2563EB">
-              <circle cx="250" cy="250" r="9"/>
-              <circle cx="120" cy="150" r="5"/>
-              <circle cx="380" cy="140" r="5"/>
-              <circle cx="150" cy="380" r="5"/>
-              <circle cx="370" cy="360" r="5"/>
-              <circle cx="250" cy="90" r="5"/>
-            </g>
-          </svg>
-        </div>
-
+      <article class="project project-showcase reveal">
+        <figure class="project-visual project-media">
+          <span class="project-tag">01 / PROJECT</span>
+          <img loading="lazy" decoding="async" width="1040" height="674" src="assets/projects/support-screenshot.webp" alt="Local screenshot of the React shopping-support chat with sample catalog results.">
+          <figcaption>Local screenshot of the React shopping-support chat with sample catalog results.</figcaption>
+        </figure>
         <div class="project-body">
           <h3>AI-Powered Customer Support Automation Platform</h3>
-          <p class="project-desc">
-            Developed an AI-powered customer support platform using Retrieval-Augmented Generation
-            (RAG) to provide accurate and context-aware responses. Built a backend using FastAPI
-            and Sentence Transformers with FAISS for efficient query processing, with confidence
-            scoring and human escalation mechanisms.
-          </p>
-          <div class="chip-list">
-            <span>Python</span><span>FastAPI</span><span>RAG</span><span>Sentence Transformers</span><span>FAISS</span><span>AI / ML</span>
-          </div>
-
+          <p class="project-desc">A shopping-support prototype that turns product requests into keyword, color, and budget filters and displays matching catalog items in a React chat.</p>
+          <div class="chip-list"><span>React</span><span>Express</span><span>FastAPI</span><span>MongoDB</span></div>
           <div class="project-actions">
-            <a href="https://github.com/gaddamanish06/ai-powered-customer-support-platform" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
-              View Code <svg width="14" height="14"><use href="#i-arrow"></use></svg>
+            <a href="https://github.com/gaddamanish06/ai-powered-customer-support-platform" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" aria-label="View on GitHub: AI-Powered Customer Support Automation Platform (opens in a new tab)">
+              <svg width="15" height="15" aria-hidden="true"><use href="#i-github" fill="currentColor" stroke="none"></use></svg>
+              View on GitHub
+              <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow" transform="rotate(-45 12 12)"></use></svg>
             </a>
-            <a href="https://github.com/gaddamanish06/ai-powered-customer-support-platform" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">
-              <svg width="15" height="15"><use href="#i-github"></use></svg> GitHub
-            </a>
-            <button class="project-toggle" data-target="details-1" aria-expanded="false">
-              Details <svg width="13" height="13" class="chevron"><use href="#i-plus"></use></svg>
+            <button class="project-toggle" type="button" aria-controls="details-1" aria-expanded="false">
+              Details <svg width="13" height="13" class="chevron" aria-hidden="true"><use class="details-closed-icon" href="#i-plus"></use><use class="details-open-icon" href="#i-minus"></use></svg>
             </button>
           </div>
-
-          <div class="project-details" id="details-1" hidden>
-            <div>
-              <h4>Challenge</h4>
-              <p>Support teams needed fast, accurate answers to repetitive product questions without losing the ability to hand off nuanced cases to a human.</p>
-            </div>
-            <div>
-              <h4>Solution</h4>
-              <p>Built a RAG pipeline that retrieves the most relevant knowledge-base passages via FAISS similarity search, then generates grounded responses with a confidence score that triggers escalation when the model is uncertain.</p>
-            </div>
-            <div>
-              <h4>Key Features</h4>
-              <ul>
-                <li>Context-aware retrieval over a vector index built with Sentence Transformers</li>
-                <li>Confidence scoring with automatic human escalation</li>
-                <li>FastAPI backend designed for low-latency query handling</li>
-              </ul>
-            </div>
+          <div class="project-details" id="details-1" hidden inert>
+            <div><h4>Challenge</h4><p>Help shoppers find matching items without navigating several filter menus.</p></div>
+            <div><h4>Approach</h4><p>React sends a message to Express, which calls FastAPI. The service parses filters, queries MongoDB or a fallback catalog, and returns product cards with a templated reply.</p></div>
+            <div><h4>Scope</h4><p>The public code shows catalog search and a sample chat flow. RAG, FAISS-based retrieval, and human escalation are listed as planned, not as shipped features.</p></div>
+            <p><a class="case-link" href="assets/projects/support-architecture.svg" target="_blank" rel="noopener noreferrer">Open architecture diagram</a></p>
           </div>
         </div>
       </article>
 
-      <!-- Project 02 — Reversed -->
-      <article class="project project-reverse reveal">
+      <article class="project project-showcase reveal">
+        <figure class="project-visual project-media">
+          <span class="project-tag">02 / PROJECT</span>
+          <img loading="lazy" decoding="async" width="1040" height="832" src="assets/projects/plant-screenshot.webp" alt="The Streamlit plant disease prototype shows a leaf image and a sample model prediction.">
+          <figcaption>Local screenshot of a sample model prediction.</figcaption>
+        </figure>
         <div class="project-body">
-          <span class="project-tag project-tag-muted">02</span>
           <h3>Plant Disease Detection and Pesticide Recommendation System</h3>
-          <p class="project-desc">
-            Developed a deep-learning application to detect plant diseases from leaf images using
-            CNN models. Built an interface for real-time predictions and pesticide recommendations
-            using the PlantVillage dataset.
-          </p>
-          <div class="chip-list">
-            <span>Python</span><span>CNN</span><span>Deep Learning</span><span>Streamlit</span>
-          </div>
-
+          <p class="project-desc">A Streamlit prototype that runs a saved Keras model on a leaf photo and displays an educational recommendation for mapped disease labels.</p>
+          <div class="chip-list"><span>Python</span><span>Streamlit</span><span>Keras</span><span>Pillow</span></div>
           <div class="project-actions">
-            <a href="https://github.com/gaddamanish06/Plant-Disease-Detection-and-Pesticide-Recomendation" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
-              View Code <svg width="14" height="14"><use href="#i-arrow"></use></svg>
+            <a href="https://github.com/gaddamanish06/Plant-Disease-Detection-and-Pesticide-Recomendation" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" aria-label="View on GitHub: Plant Disease Detection and Pesticide Recommendation System (opens in a new tab)">
+              <svg width="15" height="15" aria-hidden="true"><use href="#i-github" fill="currentColor" stroke="none"></use></svg>
+              View on GitHub
+              <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow" transform="rotate(-45 12 12)"></use></svg>
             </a>
-            <a href="https://github.com/gaddamanish06/Plant-Disease-Detection-and-Pesticide-Recomendation" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">
-              <svg width="15" height="15"><use href="#i-github"></use></svg> GitHub
-            </a>
-            <button class="project-toggle" data-target="details-2" aria-expanded="false">
-              Details <svg width="13" height="13" class="chevron"><use href="#i-plus"></use></svg>
+            <button class="project-toggle" type="button" aria-controls="details-2" aria-expanded="false">
+              Details <svg width="13" height="13" class="chevron" aria-hidden="true"><use class="details-closed-icon" href="#i-plus"></use><use class="details-open-icon" href="#i-minus"></use></svg>
             </button>
           </div>
-
-          <div class="project-details" id="details-2" hidden>
-            <div>
-              <h4>Challenge</h4>
-              <p>Farmers often lack quick access to expertise for identifying crop diseases early, leading to yield loss.</p>
-            </div>
-            <div>
-              <h4>Solution</h4>
-              <p>Trained a CNN classifier on the PlantVillage dataset and wrapped it in a Streamlit interface that returns a diagnosis and a matching pesticide recommendation from a single leaf photo.</p>
-            </div>
-            <div>
-              <h4>Key Features</h4>
-              <ul>
-                <li>Real-time image classification in the browser</li>
-                <li>Pesticide recommendations mapped to detected disease classes</li>
-                <li>Lightweight enough to run on modest hardware</li>
-              </ul>
-            </div>
+          <div class="project-details" id="details-2" hidden inert>
+            <div><h4>Challenge</h4><p>Present a leaf-image prediction and describe what the output means.</p></div>
+            <div><h4>Approach</h4><p>The app converts an uploaded leaf photo to normalized 256×256 RGB, runs inference, and looks up recommendations for three mapped labels.</p></div>
+            <div><h4>Scope</h4><p>An educational prototype, not a field-validated diagnosis or pesticide prescription. In one local test, the displayed label differed from the sample filename.</p></div>
+            <p><a class="case-link" href="assets/projects/plant-architecture.svg" target="_blank" rel="noopener noreferrer">Open architecture diagram</a></p>
           </div>
-        </div>
-
-        <div class="project-visual project-visual-sm">
-          <svg class="project-art" viewBox="0 0 400 400" aria-hidden="true">
-            <defs>
-              <linearGradient id="gradLeaf" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0%" stop-color="#60A5FA"/>
-                <stop offset="100%" stop-color="#2563EB"/>
-              </linearGradient>
-            </defs>
-            <g fill="none" stroke="url(#gradLeaf)" stroke-width="1.3" opacity="0.55">
-              <rect x="90" y="90" width="60" height="60" rx="10"/>
-              <rect x="180" y="140" width="60" height="60" rx="10"/>
-              <rect x="120" y="220" width="60" height="60" rx="10"/>
-              <rect x="240" y="230" width="60" height="60" rx="10"/>
-              <line x1="150" y1="120" x2="200" y2="150"/>
-              <line x1="180" y1="200" x2="150" y2="230"/>
-              <line x1="210" y1="200" x2="260" y2="240"/>
-            </g>
-          </svg>
         </div>
       </article>
 
-      <!-- Project 03 -->
-      <article class="project project-compact reveal">
+      <article class="project project-showcase reveal">
+        <figure class="project-visual project-media">
+          <span class="project-tag">03 / PROJECT</span>
+          <img loading="lazy" decoding="async" width="964" height="900" src="assets/projects/prediction-screenshot.webp" alt="Local screenshot of the Streamlit score prediction interface with sample inputs.">
+          <figcaption>Local screenshot of the Streamlit score prediction interface with sample inputs.</figcaption>
+        </figure>
         <div class="project-body">
-          <span class="project-tag project-tag-muted">03</span>
           <h3>Machine Learning Prediction API</h3>
-          <p class="project-desc">
-            Built a REST API to serve machine-learning model predictions, with local deployment,
-            testing, and version control handled through Git and Postman.
-          </p>
-          <div class="chip-list">
-            <span>Python</span><span>FastAPI</span><span>Machine Learning</span><span>REST API</span><span>Postman</span>
-          </div>
-
+          <p class="project-desc">A FastAPI service that estimates a sample exam score from study time, sleep, and attendance. Try the same synthetic-data calculation in the browser.</p>
+          <div class="chip-list"><span>Python</span><span>FastAPI</span><span>Pydantic</span><span>scikit-learn</span><span>Streamlit</span></div>
           <div class="project-actions">
-            <a href="https://github.com/gaddamanish06" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
-              View GitHub Profile <svg width="14" height="14"><use href="#i-arrow"></use></svg>
+            <a href="https://github.com/gaddamanish06/machine-learning-prediction-api" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" aria-label="View on GitHub: Machine Learning Prediction API (opens in a new tab)">
+              <svg width="15" height="15" aria-hidden="true"><use href="#i-github" fill="currentColor" stroke="none"></use></svg>
+              View on GitHub
+              <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow" transform="rotate(-45 12 12)"></use></svg>
             </a>
-            <button class="project-toggle" data-target="details-3" aria-expanded="false">
-              Details <svg width="13" height="13" class="chevron"><use href="#i-plus"></use></svg>
+            <a href="demos/ml-prediction.html" class="btn btn-primary btn-sm">Try browser demo</a>
+            <button class="project-toggle" type="button" aria-controls="details-3" aria-expanded="false">
+              Details <svg width="13" height="13" class="chevron" aria-hidden="true"><use class="details-closed-icon" href="#i-plus"></use><use class="details-open-icon" href="#i-minus"></use></svg>
             </button>
           </div>
-
-          <div class="project-details" id="details-3" hidden>
-            <div>
-              <h4>Challenge</h4>
-              <p>Trained models need a reliable, testable interface before they can be used by any downstream application.</p>
-            </div>
-            <div>
-              <h4>Solution</h4>
-              <p>Wrapped a trained model in a FastAPI service with typed request/response schemas, validated locally with a Postman test suite before each release.</p>
-            </div>
-            <div>
-              <h4>Key Features</h4>
-              <ul>
-                <li>Versioned REST endpoints for predictions</li>
-                <li>Postman collection for repeatable testing</li>
-                <li>Structured for straightforward cloud deployment</li>
-              </ul>
-            </div>
+          <div class="project-details" id="details-3" hidden inert>
+            <div><h4>Challenge</h4><p>Expose a trained model behind a repeatable API with clear input limits.</p></div>
+            <div><h4>Approach</h4><p>A linear regression model trains on 16 generated examples. FastAPI and Pydantic validate the request and return a score bounded to 0–100.</p></div>
+            <div><h4>Scope</h4><p>Uses synthetic data for learning. The browser demo runs the exported calculation locally; it does not call a hosted API or assess real students.</p></div>
+            <p><a class="case-link" href="assets/projects/prediction-architecture.svg" target="_blank" rel="noopener noreferrer">Open architecture diagram</a></p>
           </div>
         </div>
       </article>
 
+      <article class="project project-showcase reveal">
+        <figure class="project-visual project-media">
+          <span class="project-tag">04 / PROJECT</span>
+          <img loading="lazy" decoding="async" width="1040" height="674" src="assets/projects/team-screenshot.webp" alt="Local screenshot of Team Task Manager with demo data.">
+          <figcaption>Local screenshot of Team Task Manager with demo data.</figcaption>
+        </figure>
+        <div class="project-body">
+          <h3>Team Task Manager</h3>
+          <p class="project-desc">A local Node.js and JavaScript prototype for organizing projects, assigning tasks, and tracking team progress in a dashboard.</p>
+          <div class="chip-list"><span>Node.js</span><span>JavaScript</span><span>REST APIs</span><span>JSON</span></div>
+          <div class="project-actions">
+            <a href="https://github.com/gaddamanish06/team-task-manager" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" aria-label="View on GitHub: Team Task Manager (opens in a new tab)">
+              <svg width="15" height="15" aria-hidden="true"><use href="#i-github" fill="currentColor" stroke="none"></use></svg>
+              View on GitHub
+              <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow" transform="rotate(-45 12 12)"></use></svg>
+            </a>
+            <button class="project-toggle" type="button" aria-controls="details-4" aria-expanded="false">
+              Details <svg width="13" height="13" class="chevron" aria-hidden="true"><use class="details-closed-icon" href="#i-plus"></use><use class="details-open-icon" href="#i-minus"></use></svg>
+            </button>
+          </div>
+          <div class="project-details" id="details-4" hidden inert>
+            <div><h4>Challenge</h4><p>Separate team roles and project permissions while keeping task assignment straightforward.</p></div>
+            <div><h4>Approach</h4><p>HTTP endpoints handle login, project membership, tasks, and dashboard totals. Admin, owner, and membership checks limit access, and a local JSON file stores demo data.</p></div>
+            <div><h4>Scope</h4><p>A local workflow prototype, not a hosted multi-tenant service. It shows task states, assignments, and overdue counts.</p></div>
+            <p><a class="case-link" href="assets/projects/team-architecture.svg" target="_blank" rel="noopener noreferrer">Open architecture diagram</a></p>
+          </div>
+        </div>
+      </article>
     </div>
   </section>
 
@@ -571,10 +556,26 @@
 
     <div class="cert-list">
       <div class="cert-row reveal">
+        <svg width="20" height="20" class="cert-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 5h16v12H4zM8 9h8m-8 4h6"/></svg>
+        <div>
+          <h3>Introduction to Modern AI</h3>
+          <p>Cisco Networking Academy · September 2026</p>
+          <a class="cert-verify" href="https://www.netacad.com/recognitions/verify/3a29b9d1-e8bd-458f-a813-85ae009a3012" target="_blank" rel="noopener noreferrer">Verify with Cisco</a>
+        </div>
+      </div>
+      <div class="cert-row reveal">
+        <svg width="20" height="20" class="cert-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 5h14v14H5zM8 9h8m-8 4h6"/></svg>
+        <div>
+          <h3>Unlocking LLMs and Creative Prompt Engineering</h3>
+          <p>EnsoView and Sreenidhi Institute of Science and Technology · September 2023</p>
+        </div>
+      </div>
+      <div class="cert-row reveal">
         <svg width="20" height="20" class="cert-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4h16v12H4z"/><path d="M8 20h8M12 16v4"/></svg>
         <div>
           <h3>SQL and Relational Databases 101</h3>
           <p>IBM Developer Skills Network</p>
+          <a class="cert-verify" href="https://courses.cognitiveclass.ai/certificates/ac45187b56e84159bfef86edef74529b" target="_blank" rel="noopener noreferrer">Verify SQL and Relational Databases 101</a>
         </div>
       </div>
       <div class="cert-row reveal">
@@ -582,6 +583,7 @@
         <div>
           <h3>Prompt Engineering for Everyone</h3>
           <p>IBM Developer Skills Network</p>
+          <a class="cert-verify" href="https://courses.cognitiveclass.ai/certificates/580b78e888994a239e8175aca4dbd182" target="_blank" rel="noopener noreferrer">Verify Prompt Engineering for Everyone</a>
         </div>
       </div>
       <div class="cert-row reveal">
@@ -617,6 +619,28 @@
   </section>
 
   <!-- ============ CONTACT ============ -->
+  <section class="section portfolio-faq" id="faq" aria-labelledby="faq-title">
+    <p class="eyebrow">QUICK ANSWERS</p>
+    <h2 class="section-heading" id="faq-title">Ask Anish</h2>
+    <p class="section-sub">Short answers about my work and availability. No chat data is collected.</p>
+    <details>
+      <summary>What roles are you looking for?</summary>
+      <p>Full-time, entry-level roles in Python development, backend engineering, or applied AI. <a href="#contact">Get in touch</a>.</p>
+    </details>
+    <details>
+      <summary>Where can I see your code?</summary>
+      <p>Each card in <a href="#projects">Selected Work</a> links to its public GitHub repository.</p>
+    </details>
+    <details>
+      <summary>What’s your degree and final CGPA?</summary>
+      <p>I completed a B.Tech in Artificial Intelligence and Machine Learning (2022–2026) with a final CGPA of 7.60/10. See <a href="#about">Education</a>.</p>
+    </details>
+    <details>
+      <summary>Where can I find your résumé?</summary>
+      <p>The <a href="#recruiter">recruiter overview</a> includes both a browser preview and a PDF download.</p>
+    </details>
+  </section>
+
   <section class="section" id="contact">
     <p class="eyebrow">06 / Contact</p>
     <h2 class="section-heading">Let's build something<br>intelligent.</h2>
@@ -699,6 +723,6 @@
   </button>
 </footer>
 
-<script src="script.js?v=portfolio-v2-02"></script>
+<script src="script.js?v=portfolio-v2-final3"></script>
 </body>
 </html>
