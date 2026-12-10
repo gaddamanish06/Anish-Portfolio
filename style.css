@@ -812,7 +812,8 @@ input, textarea { font-family: inherit; }
 }
 .project-toggle:hover { color: var(--accent); }
 .project-toggle .chevron { transition: transform 0.3s var(--ease); stroke: currentColor; fill: none; }
-.project-toggle[aria-expanded="true"] .chevron { transform: rotate(45deg); }
+.project-toggle .details-open-icon, .project-toggle[aria-expanded="true"] .details-closed-icon { display: none; }
+.project-toggle[aria-expanded="true"] .details-open-icon { display: inline; }
 
 .project-details {
   margin-top: 24px;
@@ -1073,7 +1074,7 @@ a.contact-row:hover { color: var(--accent); padding-left: 8px; }
   .nav-toggle.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
   .nav-toggle.open span:nth-child(2) { opacity: 0; }
   .nav-toggle.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
-  .btn-sm.btn-primary { display: none; }
+  .nav-right > .btn-sm.btn-primary { display: none; }
 }
 
 @media (max-width: 640px) {
